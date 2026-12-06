@@ -1,0 +1,13 @@
+.navhead a {
+text-decoration: none;
+padding: 20px;
+font-size: 25px;
+}
+body{
+    margin: 20px
+}
+
+.date{
+    padding: 20px;
+}
+
